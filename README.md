@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/metap00/Cybersecurity_News/actions/workflows/tests.yml/badge.svg)](https://github.com/metap00/Cybersecurity_News/actions/workflows/tests.yml)
 
-**A self-hosted pipeline that turns 18 security sources into a plain-English Telegram brief every morning: 3-5 fact-checked stories, the day's new words, and 3 quiz questions that prove it was read.** Four small stages with three Claude models (Haiku, Sonnet, Opus) and plain Python, standard library only, 60+ tests.
+**A self-hosted pipeline that turns 18 security sources into a plain-English Telegram brief every morning: 3-5 fact-checked stories, the day's new words, and 3 quiz questions that prove it was read.** Five small stages with three Claude models (Haiku, Sonnet, Opus) and plain Python, standard library only, 60+ tests.
 
 ```sh
 python -m brief.run --demo     # see a real brief in your terminal: no tokens, no network, no setup
