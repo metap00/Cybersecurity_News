@@ -1,4 +1,4 @@
-# 🛡 Cybersecurity News: a morning brief that gets read
+# Cybersecurity News: a daily Telegram security brief
 
 [![Tests](https://github.com/metap00/Cybersecurity_News/actions/workflows/tests.yml/badge.svg)](https://github.com/metap00/Cybersecurity_News/actions/workflows/tests.yml)
 
@@ -10,9 +10,9 @@ python -m brief.run --demo     # see a real brief in your terminal: no tokens, n
 
 ## The problem
 
-I am moving into a junior SOC analyst role, so I built myself a daily security digest. Then I stopped reading it.
+I work in technical support and am preparing for SOC roles, so I wanted a daily security digest. The first version was built, and then I stopped reading it.
 
-The first version was a single AI agent with one 16 KB prompt that fetched, ranked, wrote and emailed everything. When I measured it, the reasons I skipped it were plain:
+The first version was a single AI agent with one 16 KB prompt that fetched, ranked, wrote and emailed everything. Measured over 116 sends, the reasons I skipped it were plain:
 
 - **Too long.** Median 605 words and 7 stories per email, plus a 2,900-word web page.
 - **The useful part was hidden** behind clicks.
@@ -20,7 +20,11 @@ The first version was a single AI agent with one 16 KB prompt that fetched, rank
 - **A third of the sends were empty** (36 of 116) because feeds failed, and they still went out.
 - **About 6% of the links were wrong** (a feed URL or a homepage instead of the article).
 
-So I redesigned it around one goal: **the brief gets read.** It is written for one reader (the profile in [`profile.md`](profile.md)), it fits on a phone, everything is readable without a click, and a 3-question quiz plus a streak make reading visible. The full diagnosis and design are in [`PLAN.md`](PLAN.md).
+So it was redesigned around one goal: **the brief gets read.** It is written for one reader (the profile in [`profile.md`](profile.md)), it fits on a phone, everything is readable without a click, and a 3-question quiz plus a streak make reading visible. The full diagnosis and design are in [`PLAN.md`](PLAN.md).
+
+## How it was built
+
+The code, the tests and the analysis in [`PLAN.md`](PLAN.md) were written with AI coding agents (Claude Code), following the instructions in [`CLAUDE.md`](CLAUDE.md). I set the goal (a brief I actually read), I am its only reader, and I decide what changes.
 
 ## How it works
 
