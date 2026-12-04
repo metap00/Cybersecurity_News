@@ -1,0 +1,4 @@
+# The pages in summaries/ and index.html are output of the first version of the pipeline,
+# not source. Keep them out of the language statistics.
+summaries/** linguist-generated
+index.html linguist-generated
